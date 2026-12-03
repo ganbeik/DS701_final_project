@@ -82,7 +82,7 @@ We used AI assistants (Claude) as a coding and writing aid. Every result in this
 
 | Question | How AI was used |
 |---|---|
-| Q1 (Natalie) | *[Natalie: describe how AI was used for Question 1.]* |
+| Q1 (Natalie) | Explaining how to write the code and methods like TF-IDF and macro F1; I then went through the notebook block by block to check accuracy and changed anything that needed it. |
 | Q2 (Ganbei) | Explaining pandas, matplotlib, TF-IDF, SVD, silhouette and ARI while learning them; drafting the explanation cells after each code cell; writing the k-check cell that tests which subjects get their own topic at each k; reviewing the pipeline, which surfaced the duplicate reviews, the need for effect sizes (Cramér's V) next to p-values, and the sentiment overlap between topics and ratings; formatting the write-up; and git help for the pull request. |
 | Q3 (Becky) | *[Becky: describe how AI was used for Question 3.]* |
 
